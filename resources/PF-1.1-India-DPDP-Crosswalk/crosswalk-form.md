@@ -1,6 +1,9 @@
 # Crosswalk Contribution Form
 
-**Contributor:** Kunal Ratnu
+**Contributor:**
+
+- **Author and maintainer** — Kunal Ratnu
+- **Peer review contributors** — Ajay Rathore, Priyanka Choudhary and Shubhangi Joshi
 
 **Contributor GitHub Username:** @KunalCyber
 
@@ -21,6 +24,10 @@
 
 **Source Type:** Laws and regulations
 
-**Contributor Notes:** Start with any of the 103 active Subcategories to find related Indian provisions and the limits of each comparison. Start with a legal provision to see who it applies to, when it takes effect and what to check. Separate labels identify Consent Manager applicants and registered Consent Managers.
+**Contributor Notes:** This crosswalk extends earlier work on India’s DPDP Act and Rules to the revised PF 1.1 Core. It tracks the phased commencement of the Act and Rules and explains the reasoning behind each of the 216 mappings.
+
+Start with any of the 103 active Subcategories to find related Indian provisions and the limits of each comparison. Start with a legal provision to see who it applies to, when it takes effect and what to check. Separate labels identify Consent Manager applicants and registered Consent Managers.
 
 Both indexes show the same rating for each pair. Close [C] and Partial [P] describe the action the two texts share. Supports [S] means the PF practice helps someone carry out the duty. A gap means the review found no specific relationship. These judgments cannot establish legal compliance.
+
+My thanks to the peer reviewers for challenging the ratings and drawing attention to the separate breach reporting duties under Rule 7.
